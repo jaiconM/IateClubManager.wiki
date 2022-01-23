@@ -21,7 +21,7 @@ O acesso ao sistema deve ser feito através da internet para o time de gestão d
 
 Os sócios também terão acesso ao sistema, mas apenas as funcionalidades de visualização de seus dados, alteração de dados pessoais, adição e/ou remoção de dependentes e tripulantes, acesso ao histórico e criação de planos de navegação além de acesso ao seu histórico de pagamentos.
 
-A funcionalidade de criação de planos de navegação também deve ser feita através de uma aplicação mobile. (não nesseário)
+A funcionalidade de criação de planos de navegação também deve ser feita através de uma aplicação mobile. (não necessário)
 
 ### Prova de Conceito
 A empresa solicita que seja construído um sistema que atenda o cenário

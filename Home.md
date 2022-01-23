@@ -17,11 +17,11 @@ Para que se possa permitir que uma embarcação saia do iate clube para navegaç
 
 Os planos de navegação criados ficam enfileirados e as embarcações são liberadas para navegação de acordo com a fila. Eventualmente uma embarcação que estava na primeira posição a ser liberada pode dar a vez para a embarcação seguinte, e assim passa a ser a próxima a ser liberada.
 
-	O acesso ao sistema deve ser feito através da internet para o time de gestão do iate clube que tem acesso a todas as funcionalidades do sistema. 
+O acesso ao sistema deve ser feito através da internet para o time de gestão do iate clube que tem acesso a todas as funcionalidades do sistema.
 
 Os sócios também terão acesso ao sistema, mas apenas as funcionalidades de visualização de seus dados, alteração de dados pessoais, adição e/ou remoção de dependentes e tripulantes, acesso ao histórico e criação de planos de navegação além de acesso ao seu histórico de pagamentos.
 
-	A funcionalidade de criação de planos de navegação também deve ser feita através de uma aplicação mobile.
+A funcionalidade de criação de planos de navegação também deve ser feita através de uma aplicação mobile. (não nesseário)
 
 ### Prova de Conceito
 A empresa solicita que seja construído um sistema que atenda o cenário
